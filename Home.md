@@ -2,7 +2,9 @@
 Возможно тут есть еще и некоторая информация от меня, если я что то нарою
 Спасибо чудесным людям за сорс инфы: 
 [aridae](https://github.com/aridae)
+
 [zakolm](https://github.com/zakolm)
+
 [chrislvt](https://github.com/chrislvt)
 
 
